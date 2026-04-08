@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Data — raw and processed files are large; re-generate locally via fetch.py / build.py
+data/raw/*.parquet
+data/processed/*.parquet
+
+# Checkpoints — large binary weights; re-generate via train.py
+# Remove the lines below if you want to commit pre-trained weights for Streamlit Cloud
+checkpoints/*.pt
+checkpoints/*.json
+
+# Notebooks
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Test and tooling caches
+.pytest_cache/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
